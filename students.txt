@@ -1,0 +1,5 @@
+101 Rahul 20 CSE 85
+102 Priya 19 IT 35
+103 Amit 21 ECE 78
+104 Sneha 20 CSE 92
+105 Arjun 22 ME 67
